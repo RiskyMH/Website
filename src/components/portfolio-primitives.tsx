@@ -97,7 +97,7 @@ export function ExperimentList({ children }: { children: React.ReactNode }) {
 
 export function ToolList({ children }: { children: React.ReactNode }) {
   return (
-    <div className={`tools-list grid grid-cols-4 border-y border-line max-[900px]:grid-cols-2 max-[600px]:grid-cols-1 ${compactPillClass}`}>
+    <div className={`tools-list grid grid-cols-4 border-y border-line max-[900px]:grid-cols-2 max-[600px]:grid-cols-1 [&:has(article:nth-child(5))_article:nth-child(-n+4)]:border-b ${compactPillClass}`}>
       {children}
     </div>
   );
@@ -159,7 +159,7 @@ export function ToolRow({ name, description, children }: {
   children: React.ReactNode;
 }) {
   return (
-    <article className="tool-row flex min-h-[96px] min-w-0 flex-col justify-center gap-2 border-r border-line p-[13px] last:border-r-0 max-[600px]:min-h-[88px] max-[600px]:border-b max-[600px]:border-r-0 max-[600px]:last:border-b-0">
+    <article className="tool-row flex min-h-[96px] min-w-0 flex-col justify-center gap-2 border-r border-line p-[13px] last:border-r-0 [&:nth-child(4n)]:border-r-0 max-[600px]:min-h-[88px] max-[600px]:border-b max-[600px]:border-r-0 max-[600px]:last:border-b-0">
       <h3 className="m-0 font-mono text-[13px] font-[600] leading-[1.35]">{name}</h3>
       <p className="m-0 text-[12px] leading-[1.45] text-secondary">{description}</p>
       {children}

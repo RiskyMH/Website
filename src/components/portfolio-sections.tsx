@@ -195,14 +195,14 @@ export function DiscordProjects() {
             <ProjectLink href="https://discord.com/discovery/applications/1557739341017522176" icon={<Brand icon={DiscordIcon} />}>Invite</ProjectLink>
           </ProjectLinks>
         </ItemCard>
-        <ItemCard name="RiskyBOT" description="A Discord bot with a collection of fun features." icon={<ProjectIcon icon={RiskybotIcon} />} href="https://discord.com/discovery/applications/780657028695326720" className="project-card">
+        <ItemCard name="RiskyBOT" description="A Discord bot with a collection of fun features." icon={<ProjectIcon icon={RiskybotIcon} />} href="https://discord.com/discovery/applications/780657028695326720" className="project-card" archived>
           <ProjectLinks className="pl-[49px]">
             <ProjectLink href="https://github.com/RiskyMH/RiskyBOT" icon={<Brand icon={GithubIcon} />}>GitHub</ProjectLink>
             <ProjectLink href="https://bot.riskymh.dev" icon={<Brand icon={GlobeIcon} />}>Website</ProjectLink>
             <ProjectLink href="https://discord.com/oauth2/authorize?client_id=780657028695326720" icon={<Brand icon={DiscordIcon} />}>Invite</ProjectLink>
           </ProjectLinks>
         </ItemCard>
-        <ItemCard name="The Fire Bot" description="A multi-purpose bot for the RiskyMH server." icon={<ProjectIcon icon={FlameIcon} className="p-2 text-accent" />} href="https://github.com/RiskyMH/the-fire-bot" className="project-card">
+        <ItemCard name="The Fire Bot" description="A multi-purpose bot with random features for my server." icon={<ProjectIcon icon={FlameIcon} className="p-2 text-accent" />} href="https://github.com/RiskyMH/the-fire-bot" className="project-card">
           <ProjectLinks className="pl-[49px]">
             <ProjectLink href="https://github.com/RiskyMH/the-fire-bot" icon={<Brand icon={GithubIcon} />}>GitHub</ProjectLink>
             <ProjectLink href="https://discord.com/oauth2/authorize?client_id=1478485035752362096" icon={<Brand icon={DiscordIcon} />}>Invite</ProjectLink>
@@ -297,6 +297,9 @@ export function Experiments() {
             <ProjectLink href="https://bun-docs.vercel.app/docs" icon={<Brand icon={GlobeIcon} />}>Website</ProjectLink>
           </ProjectLinks>
         </ExperimentRow>
+        <ExperimentRow name="discord-proxy" description="Two small local proxies that own Discord gateway sessions and rate limits, so your bot can be stateless and disposable.">
+          <ProjectLinks><ProjectLink href="https://github.com/RiskyMH/discord-proxy" icon={<Brand icon={GithubIcon} />}>GitHub</ProjectLink></ProjectLinks>
+        </ExperimentRow>
       </ExperimentList>
     </WorkSection>
   );
@@ -372,7 +375,7 @@ export function SiteFooter() {
           <FooterSocialLink href="https://riskymh.dev" icon={<Brand icon={GlobeIcon} />}>This website</FooterSocialLink>
         </SocialGroup>
       </div>
-      <div className="footer-bottom flex items-center gap-[14px] pt-[17px] text-[12px] text-muted max-[600px]:flex-wrap max-[600px]:gap-x-3 max-[600px]:gap-y-2">
+      <div className="footer-bottom flex items-center gap-[14px] pt-[17px] pb-[7px] text-[12px] text-muted max-[600px]:flex-wrap max-[600px]:gap-x-3 max-[600px]:gap-y-2">
         <a className="footer-wordmark inline-flex items-center gap-[9px] whitespace-nowrap text-[14px] font-[680] tracking-[-.025em] text-primary [&_svg]:size-[16px]" href="#top">
           <FireIcon aria-hidden="true" /><span>RiskyMH</span>
         </a>
