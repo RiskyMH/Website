@@ -12,6 +12,7 @@ export { default as ExternalIcon } from "./external-icon.svg";
 export { default as Swords } from "./swords.svg";
 export { default as HeartIcon } from "./heart-icon.svg";
 export { default as ArrowDownIcon } from "./arrow-down-icon.svg";
+export { default as DownloadIcon } from "./download-icon.svg";
 export { default as FlameIcon } from "./flame-icon.svg";
 export { default as ArrowUpIcon } from "./arrow-up.svg";
 export { default as ArrowRightIcon } from "./arrow-right.svg";
@@ -28,4 +29,5 @@ export { default as StickyRolesIcon } from "../../../public/sticky-roles.svg";
 export { default as MemberScreeningIcon } from "../../../public/member-screening.svg";
 export { default as SecurityActionsIcon } from "../../../public/security-actions.svg";
 export { default as ToolsIcon } from "../../../public/tools.svg";
+export { default as MarkdownifyIcon } from "../../../public/markdownify.svg";
 

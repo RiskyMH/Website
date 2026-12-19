@@ -7,6 +7,7 @@ import {
 import {
   HeartIcon,
   ArrowDownIcon,
+  DownloadIcon,
   ArrowUpIcon,
   Swords,
   FireIcon,
@@ -23,6 +24,7 @@ import {
   MemberScreeningIcon,
   SecurityActionsIcon,
   ToolsIcon,
+  MarkdownifyIcon,
   GithubIcon,
   MailIcon,
   GlobeIcon,
@@ -236,6 +238,12 @@ export function Applications() {
             <ProjectLink href="https://github.com/RiskyMH/EmailThing" icon={<Brand icon={GithubIcon} />}>GitHub</ProjectLink>
           </ProjectLinks>
         </ItemCard>
+        <ItemCard name="Markdownify" description="Converts documents, images, and audio to Markdown using platform-native UIs." icon={<ProjectIcon icon={MarkdownifyIcon} />} href="https://github.com/RiskyMH/Markdownify" className="application-card">
+          <ProjectLinks className="pl-[49px]">
+            <ProjectLink href="https://github.com/RiskyMH/Markdownify/releases" icon={<Brand icon={DownloadIcon} />}>Download</ProjectLink>
+            <ProjectLink href="https://github.com/RiskyMH/Markdownify" icon={<Brand icon={GithubIcon} />}>GitHub</ProjectLink>
+          </ProjectLinks>
+        </ItemCard>
         <ItemCard name="Forms" description="Create forms and collect responses." icon={<ProjectIcon icon={FormsIcon} />} href="https://forms.riskymh.dev" className="application-card">
           <ProjectLinks className="pl-[49px]">
             <ProjectLink href="https://forms.riskymh.dev" icon={<Brand icon={GlobeIcon} />}>Website</ProjectLink>
@@ -260,12 +268,12 @@ export function Applications() {
             <ProjectLink href="https://github.com/RiskyMH/Hunger-Games" icon={<Brand icon={GithubIcon} />}>GitHub</ProjectLink>
           </ProjectLinks>
         </ItemCard>
-        <ItemCard name="Tools" description="A collection of utilities and small web tools." icon={<ProjectIcon icon={ToolsIcon} />} href="https://tools.riskymh.dev" className="application-card" archived>
+        {/* <ItemCard name="Tools" description="A collection of utilities and small web tools." icon={<ProjectIcon icon={ToolsIcon} />} href="https://tools.riskymh.dev" className="application-card" archived>
           <ProjectLinks className="pl-[49px]">
             <ProjectLink href="https://tools.riskymh.dev" icon={<Brand icon={GlobeIcon} />}>Website</ProjectLink>
             <ProjectLink href="https://github.com/RiskyMH/Tools" icon={<Brand icon={GithubIcon} />}>GitHub</ProjectLink>
           </ProjectLinks>
-        </ItemCard>
+        </ItemCard> */}
       </CardGrid>
     </WorkSection>
   );
